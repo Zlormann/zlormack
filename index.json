@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "keepDays": 30,
  "days": [
   {
-   "date": "2026-11-29",
-   "theme": "La zone de combat",
-   "themeId": "zone-fps",
-   "tagline": "MÊME JEU, MÊME PASSION",
+   "date": "2026-11-30",
+   "theme": "Le loup et la lune",
+   "themeId": "loup-lune",
+   "tagline": "PLUS QU'UN JEU, UNE COMMUNAUTÉ",
    "source": "ia",
    "files": {
-    "pcClean": "wallpapers/2026-11-29/pc-sans-texte.jpg",
-    "pcSigned": "wallpapers/2026-11-29/pc-signe.jpg",
-    "pcThumb": "wallpapers/2026-11-29/pc-vignette.jpg",
-    "mobileClean": "wallpapers/2026-11-29/mobile-sans-texte.jpg",
-    "mobileSigned": "wallpapers/2026-11-29/mobile-signe.jpg",
-    "mobileThumb": "wallpapers/2026-11-29/mobile-vignette.jpg"
+    "pcClean": "wallpapers/2026-11-30/pc-sans-texte.jpg",
+    "pcSigned": "wallpapers/2026-11-30/pc-signe.jpg",
+    "pcThumb": "wallpapers/2026-11-30/pc-vignette.jpg",
+    "mobileClean": "wallpapers/2026-11-30/mobile-sans-texte.jpg",
+    "mobileSigned": "wallpapers/2026-11-30/mobile-signe.jpg",
+    "mobileThumb": "wallpapers/2026-11-30/mobile-vignette.jpg"
    }
   }
  ]
