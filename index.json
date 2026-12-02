@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "keepDays": 30,
  "days": [
   {
-   "date": "2026-12-01",
-   "theme": "La ville sous la pluie",
-   "themeId": "ville-neon",
-   "tagline": "GOOD GAMES, BETTER DAYS",
+   "date": "2026-12-02",
+   "theme": "La forêt de brume",
+   "themeId": "foret-brume",
+   "tagline": "SAME GAME, DIFFERENT LEVEL",
    "source": "ia",
    "files": {
-    "pcClean": "wallpapers/2026-12-01/pc-sans-texte.jpg",
-    "pcSigned": "wallpapers/2026-12-01/pc-signe.jpg",
-    "pcThumb": "wallpapers/2026-12-01/pc-vignette.jpg",
-    "mobileClean": "wallpapers/2026-12-01/mobile-sans-texte.jpg",
-    "mobileSigned": "wallpapers/2026-12-01/mobile-signe.jpg",
-    "mobileThumb": "wallpapers/2026-12-01/mobile-vignette.jpg"
+    "pcClean": "wallpapers/2026-12-02/pc-sans-texte.jpg",
+    "pcSigned": "wallpapers/2026-12-02/pc-signe.jpg",
+    "pcThumb": "wallpapers/2026-12-02/pc-vignette.jpg",
+    "mobileClean": "wallpapers/2026-12-02/mobile-sans-texte.jpg",
+    "mobileSigned": "wallpapers/2026-12-02/mobile-signe.jpg",
+    "mobileThumb": "wallpapers/2026-12-02/mobile-vignette.jpg"
    }
   }
  ]
