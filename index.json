@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "keepDays": 30,
  "days": [
   {
-   "date": "2026-12-02",
-   "theme": "La forêt de brume",
-   "themeId": "foret-brume",
-   "tagline": "SAME GAME, DIFFERENT LEVEL",
+   "date": "2026-12-03",
+   "theme": "L'aurore sur le lac",
+   "themeId": "aurore-lac",
+   "tagline": "PLAY · CREATE · PROGRESS · TOGETHER",
    "source": "ia",
    "files": {
-    "pcClean": "wallpapers/2026-12-02/pc-sans-texte.jpg",
-    "pcSigned": "wallpapers/2026-12-02/pc-signe.jpg",
-    "pcThumb": "wallpapers/2026-12-02/pc-vignette.jpg",
-    "mobileClean": "wallpapers/2026-12-02/mobile-sans-texte.jpg",
-    "mobileSigned": "wallpapers/2026-12-02/mobile-signe.jpg",
-    "mobileThumb": "wallpapers/2026-12-02/mobile-vignette.jpg"
+    "pcClean": "wallpapers/2026-12-03/pc-sans-texte.jpg",
+    "pcSigned": "wallpapers/2026-12-03/pc-signe.jpg",
+    "pcThumb": "wallpapers/2026-12-03/pc-vignette.jpg",
+    "mobileClean": "wallpapers/2026-12-03/mobile-sans-texte.jpg",
+    "mobileSigned": "wallpapers/2026-12-03/mobile-signe.jpg",
+    "mobileThumb": "wallpapers/2026-12-03/mobile-vignette.jpg"
    }
   }
  ]
