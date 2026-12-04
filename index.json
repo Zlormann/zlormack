@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "keepDays": 30,
  "days": [
   {
-   "date": "2026-12-03",
-   "theme": "L'aurore sur le lac",
-   "themeId": "aurore-lac",
-   "tagline": "PLAY · CREATE · PROGRESS · TOGETHER",
+   "date": "2026-12-04",
+   "theme": "La salle d'arcade",
+   "themeId": "salle-retro",
+   "tagline": "TOUJOURS PLUS LOIN",
    "source": "ia",
    "files": {
-    "pcClean": "wallpapers/2026-12-03/pc-sans-texte.jpg",
-    "pcSigned": "wallpapers/2026-12-03/pc-signe.jpg",
-    "pcThumb": "wallpapers/2026-12-03/pc-vignette.jpg",
-    "mobileClean": "wallpapers/2026-12-03/mobile-sans-texte.jpg",
-    "mobileSigned": "wallpapers/2026-12-03/mobile-signe.jpg",
-    "mobileThumb": "wallpapers/2026-12-03/mobile-vignette.jpg"
+    "pcClean": "wallpapers/2026-12-04/pc-sans-texte.jpg",
+    "pcSigned": "wallpapers/2026-12-04/pc-signe.jpg",
+    "pcThumb": "wallpapers/2026-12-04/pc-vignette.jpg",
+    "mobileClean": "wallpapers/2026-12-04/mobile-sans-texte.jpg",
+    "mobileSigned": "wallpapers/2026-12-04/mobile-signe.jpg",
+    "mobileThumb": "wallpapers/2026-12-04/mobile-vignette.jpg"
    }
   }
  ]
