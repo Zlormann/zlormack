@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "keepDays": 30,
  "days": [
   {
-   "date": "2026-12-12",
-   "theme": "Le château dans l'orage",
-   "themeId": "chateau-orage",
-   "tagline": "PASSION · GAMEPLAY · COMMUNAUTÉ",
+   "date": "2026-12-13",
+   "theme": "La zone de combat",
+   "themeId": "zone-fps",
+   "tagline": "MÊME JEU, MÊME PASSION",
    "source": "ia",
    "files": {
-    "pcClean": "wallpapers/2026-12-12/pc-sans-texte.jpg",
-    "pcSigned": "wallpapers/2026-12-12/pc-signe.jpg",
-    "pcThumb": "wallpapers/2026-12-12/pc-vignette.jpg",
-    "mobileClean": "wallpapers/2026-12-12/mobile-sans-texte.jpg",
-    "mobileSigned": "wallpapers/2026-12-12/mobile-signe.jpg",
-    "mobileThumb": "wallpapers/2026-12-12/mobile-vignette.jpg"
+    "pcClean": "wallpapers/2026-12-13/pc-sans-texte.jpg",
+    "pcSigned": "wallpapers/2026-12-13/pc-signe.jpg",
+    "pcThumb": "wallpapers/2026-12-13/pc-vignette.jpg",
+    "mobileClean": "wallpapers/2026-12-13/mobile-sans-texte.jpg",
+    "mobileSigned": "wallpapers/2026-12-13/mobile-signe.jpg",
+    "mobileThumb": "wallpapers/2026-12-13/mobile-vignette.jpg"
    }
   }
  ]
